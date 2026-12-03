@@ -1,377 +1,377 @@
 // GENERATED FILE — do not edit by hand.
 // Refreshed by scripts/refresh-amazon-picks.mjs via the Amazon Creators API.
-// Last refresh: 2026-11-26T03:38:02.162Z
+// Last refresh: 2026-12-03T03:38:16.740Z
 import type { AmazonPicksData } from "./amazonPicks";
 
 export const amazonProducts: Record<string, AmazonPicksData> = {
   "babies-0-2": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
-      "ergonomic baby carrier",
-      "insulated diaper bag backpack",
+      "lightweight travel stroller",
+      "compact diaper bag",
       "portable bottle warmer",
-      "silicone bib apron"
+      "baby travel changing mat"
     ],
     "items": [
       {
-        "asin": "B0DT4D8C8J",
-        "title": "Ergonomic Baby Carrier Newborn to Toddler, Comfort Stylish Cute Easy Use | Good Quality, Secure Fit, Supportive, Lightweight & Breathable, Reduce Back Strain",
-        "image": "https://m.media-amazon.com/images/I/41hMamcx3tL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0DT4D8C8J?tag=kidsbayarea0d-20&ascsubtag=kba-babies-0-2",
-        "price": "$71.99"
+        "asin": "B07P1YSC18",
+        "title": "Ingenuity 3D Mini Convenience Stroller – Lightweight Stroller with Compact Fold, Multi-Position Recline, Canopy with Pop Out Sun Visor and More – Umbrella Stroller for Travel and More, Gray",
+        "image": "https://m.media-amazon.com/images/I/41SieggsddL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B07P1YSC18?tag=kidsbayarea0d-20&ascsubtag=kba-babies-0-2",
+        "price": "$69.88"
       },
       {
-        "asin": "B08L6D34VM",
-        "title": "Dikaslon Diaper Bag Backpack with Portable Changing Pad,Baby Essentials | Waterproof Large Baby Bags Travel Baby Diaper Bags for Boys Girls Moms Dads, Baby Shower Gifts Newborn Essentials Must Haves",
-        "image": "https://m.media-amazon.com/images/I/41eOvb+AL5L._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B08L6D34VM?tag=kidsbayarea0d-20&ascsubtag=kba-babies-0-2",
-        "price": "$35.99"
+        "asin": "B0DZT618RN",
+        "title": "Small Diaper Bag Tote, Crossbody Diaper Bag Mini Purse with 7 Pockets | Travel Baby Bag for Boys & Girls, 2 Bottle Pockets, Off White",
+        "image": "https://m.media-amazon.com/images/I/412Id7uP+fL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0DZT618RN?tag=kidsbayarea0d-20&ascsubtag=kba-babies-0-2",
+        "price": "$16.99"
       },
       {
         "asin": "B0DKHCWJ5G",
         "title": "Momcozy Portable Bottle Warmer for Breast Milk, Baby Travel Essentials | Fast Heating with Nutrients Preserved, Precise Temp Control, Dual Heating Modes for Breast Milk & Water, 17OZ Large Capacity",
         "image": "https://m.media-amazon.com/images/I/41mCumIXVFL._SL160_.jpg",
         "url": "https://www.amazon.com/dp/B0DKHCWJ5G?tag=kidsbayarea0d-20&ascsubtag=kba-babies-0-2",
-        "price": "$63.99"
+        "price": "$79.99"
       },
       {
-        "asin": "B0DRVHQCCV",
-        "title": "Cuddle Campus Set of 3 Silicone Bibs, Soft Adjustable Bibs for Boys & Girls | BPA Free & Waterproof, Easy to Clean, Reusable Feeding Bibs with Pocket, Baby Bibs for Eating, Suitable for Babies & Toddlers",
-        "image": "https://m.media-amazon.com/images/I/415crFPT9DL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0DRVHQCCV?tag=kidsbayarea0d-20&ascsubtag=kba-babies-0-2",
-        "price": "$5.92"
+        "asin": "B07RX5BD32",
+        "title": "Kopi Baby Portable Diaper Changing Pad with Wipes Pocket, Classic Grey | 22-In Waterproof Pad, Smart Wipes Pocket, 2 Inner Mesh Pockets, Outer Pocket, Detachable Storage, Straps, Newborn Essentials",
+        "image": "https://m.media-amazon.com/images/I/41wYGHyEZ0L._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B07RX5BD32?tag=kidsbayarea0d-20&ascsubtag=kba-babies-0-2",
+        "price": "$22.99"
       }
     ]
   },
   "toddlers-2-5": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
-      "toddler waterproof sun hat",
-      "portable toddler snack cup",
-      "toddler anti-chafe balm",
-      "toddler lost child whistle"
+      "toddler water shoes",
+      "toddler sun hat upf 50",
+      "toddler bib with pocket",
+      "portable diaper changing pad"
     ],
     "items": [
       {
-        "asin": "B0BS8WT7HL",
-        "title": "Toddler Baby Sun Hat Kids Summer Beach Essentials Adjustable Beach Hats with Bucket Wide Brim for Boys Girls Age 0-14 Years",
-        "image": "https://m.media-amazon.com/images/I/312yT4ngkBL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0BS8WT7HL?tag=kidsbayarea0d-20&ascsubtag=kba-toddlers-2-5",
-        "price": "$9.49"
+        "asin": "B091T6SXQQ",
+        "title": "Kids Boys Girls Swim Water Shoes, Toddler Kids Swim Water Shoes Non Slip Quick Dry Beach Shoes,Barefoot Sports Shoes Aqua Socks for Beach Outdoor Sports",
+        "image": "https://m.media-amazon.com/images/I/51ZjWuL8J3L._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B091T6SXQQ?tag=kidsbayarea0d-20&ascsubtag=kba-toddlers-2-5",
+        "price": "$8.99"
       },
       {
-        "asin": "B07NFZBSY2",
-        "title": "Munchkin Snack Catcher Toddler Snack Cups No Spill, 2 Pack, Pink/Purple",
-        "image": "https://m.media-amazon.com/images/I/414HXcM64JL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B07NFZBSY2?tag=kidsbayarea0d-20&ascsubtag=kba-toddlers-2-5",
-        "price": "$5.99"
+        "asin": "B0DTDCW4N4",
+        "title": "FURTALK Toddler Kids Sun Hat UPF 50+ Sun Protective Bucket Hat for Baby Summer Beach Hats",
+        "image": "https://m.media-amazon.com/images/I/41WQ6tikSLL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0DTDCW4N4?tag=kidsbayarea0d-20&ascsubtag=kba-toddlers-2-5",
+        "price": "$14.99"
       },
       {
-        "asin": "B00288L2N6",
-        "title": "Body Glide Original Anti Chafe Balm | No Chafing Stick | Prevent Arm, Chest, Butt, Thigh, Ball Chafing & Irritation | Trusted Skin Protection Since 1996 |1.5oz",
-        "image": "https://m.media-amazon.com/images/I/31YybVnuNML._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B00288L2N6?tag=kidsbayarea0d-20&ascsubtag=kba-toddlers-2-5",
-        "price": "$10.91"
+        "asin": "B08GFCX964",
+        "title": "PandaEar Set of 3 Silicone Baby Bibs Waterproof, Soft, Unisex, 10-72 Months (Brown/Blue/Green)",
+        "image": "https://m.media-amazon.com/images/I/41WRO-OeUjL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B08GFCX964?tag=kidsbayarea0d-20&ascsubtag=kba-toddlers-2-5",
+        "price": "$8.65"
       },
       {
-        "asin": "B08P1C858J",
-        "title": "Tovip 3Pcs Wood Musical Instrument Toys Small Buglet Wooden Vertical Whistle Small Speakers Trumpet Toy Children Toy(Random)",
-        "image": "https://m.media-amazon.com/images/I/41Uv8+w1J6L._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B08P1C858J?tag=kidsbayarea0d-20&ascsubtag=kba-toddlers-2-5",
-        "price": "$10.95"
+        "asin": "B0974GYJY7",
+        "title": "Toddler Water Shoes Toddler Swim Shoes Quick Dry Slip On Sneakers for Beach Pool Mesh Grey 12-18 Months Infant",
+        "image": "https://m.media-amazon.com/images/I/51Tq0Ys5d2S._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0974GYJY7?tag=kidsbayarea0d-20&ascsubtag=kba-toddlers-2-5",
+        "price": "$14.89"
       }
     ]
   },
   "kids-5-8": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
-      "kids trail walking sticks",
-      "children's headlamp with strap",
-      "kids insect net kit",
-      "kids emergency whistle"
+      "kids binoculars explorer kit",
+      "kids insulated water bottle",
+      "reusable trail map pouch",
+      "kids bug repellent band"
     ],
     "items": [
       {
-        "asin": "B0D6W3GLWH",
-        "title": "Kids Hiking Poles, Kids Walking Stick, Lightweight Aluminum Adjustable | 2 Pack, Telescoping, Retractable, Children, Youth Size, Kids Trekking Poles, Hiking Stick for Kids, Ski Poles",
-        "image": "https://m.media-amazon.com/images/I/41mAEXSk4QL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0D6W3GLWH?tag=kidsbayarea0d-20&ascsubtag=kba-kids-5-8",
-        "price": "$23.99"
-      },
-      {
-        "asin": "B00X8H2J92",
-        "title": "LED Headlamp, Super Bright Headlight Flashlight, Kids & Adults Outdoor Use | 3 AAA batteries, Hands-Free, Adjustable Headband, Lightweight, 6 Modes with red light for Outdoor, Camping, Running, Fishing",
-        "image": "https://m.media-amazon.com/images/I/511JpdkNQQL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B00X8H2J92?tag=kidsbayarea0d-20&ascsubtag=kba-kids-5-8",
-        "price": "$12.95"
-      },
-      {
-        "asin": "B0DQ4ZG1M3",
-        "title": "Bug Catcher for Kids, 17 PCS Bug Catching Kit with Bug Collector Toy Bugs | Butterfly Net Magnifying Glass Insect Catcher Tweezers, Outdoor Explorer Kit for Kids Age 3 4 5 6 7 8",
-        "image": "https://m.media-amazon.com/images/I/51UUaDMnR4L._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0DQ4ZG1M3?tag=kidsbayarea0d-20&ascsubtag=kba-kids-5-8",
+        "asin": "B0C8H681JY",
+        "title": "ESSENSON Kids Explorer Kit | Adventure Kit for Kids, Outdoor Explorer Kit with Binoculars, Summer Outdoor Toys for Kids Ages 4-8",
+        "image": "https://m.media-amazon.com/images/I/51UTT3COV0L._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0C8H681JY?tag=kidsbayarea0d-20&ascsubtag=kba-kids-5-8",
         "price": "$14.99"
       },
       {
-        "asin": "B07RNNMZW3",
-        "title": "LuxoGear Emergency Whistles with Lanyard Safety Whistle Survival Shrill Loud Blast for Kayak Life Vest Jacket Boating Fishing Boat Camping Hiking Hunting Rescue Signaling Kids Lifeguard Plastic 2 Pack",
-        "image": "https://m.media-amazon.com/images/I/51aqNGhLIWL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B07RNNMZW3?tag=kidsbayarea0d-20&ascsubtag=kba-kids-5-8",
-        "price": "$7.99"
+        "asin": "B0D9LY1PFN",
+        "title": "Fijinhom 12oz Kids Water Bottle for School, Toddler Bottles with Straws, Stainless Steel Vacuum Insulated Water Bottle for Boys&Girls, Leak-Proof, BPA-Free, Purple",
+        "image": "https://m.media-amazon.com/images/I/31D4IfcZ3mL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0D9LY1PFN?tag=kidsbayarea0d-20&ascsubtag=kba-kids-5-8",
+        "price": "$9.99"
+      },
+      {
+        "asin": "B07VHFGWTQ",
+        "title": "AquaQuest Trail Map Case - 100% Waterproof Document Dry Bag Holder with Clear Window & Lanyard (Black)",
+        "image": "https://m.media-amazon.com/images/I/515TpjSI7AL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B07VHFGWTQ?tag=kidsbayarea0d-20&ascsubtag=kba-kids-5-8",
+        "price": "$34.99"
+      },
+      {
+        "asin": "B017G1051Y",
+        "title": "Cliganic Mosquito Repellent Bracelets for Kids & Adults, Natural, 10 Pack | DEET-Free, Plant-Based Bug Bands, Individually Wrapped, Easy to Use & Convenient for Travel & Outdoors, Hiking, Camping",
+        "image": "https://m.media-amazon.com/images/I/51osqsImfOL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B017G1051Y?tag=kidsbayarea0d-20&ascsubtag=kba-kids-5-8",
+        "price": "$9.99"
       }
     ]
   },
   "tweens-8-12": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
-      "kids instant camera",
-      "kids hydration backpack",
-      "grip socks kids trampoline",
-      "portable camping fan kids"
+      "kids trail running shoes",
+      "teenage hiking water bottle",
+      "kids reflective wristband",
+      "portable first aid kit kids"
     ],
     "items": [
       {
-        "asin": "B0C6DXY5KC",
-        "title": "Dylanto Kids Camera Instant Print,1080P Kids Instant Cameras that Print Photos,Christmas Birthday Gifts for Girls Age 3-12,Portable Toy for 3 4 5 6 7 8 9 10 Year Old Girls Boys Pink",
-        "image": "https://m.media-amazon.com/images/I/41eg63OvH3L._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0C6DXY5KC?tag=kidsbayarea0d-20&ascsubtag=kba-tweens-8-12",
-        "price": "$33.99"
+        "asin": "B0DYVKX4K8",
+        "title": "Agility Peak KDZ",
+        "image": "https://m.media-amazon.com/images/I/410eOT2LrVL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0DYVKX4K8?tag=kidsbayarea0d-20&ascsubtag=kba-tweens-8-12",
+        "price": "$38.99"
       },
       {
-        "asin": "B0D9D1BGPF",
-        "title": "CamelBak Mini MULE Hydration Pack 50oz, Blue | Sized for Young Adventurers, Hydration That Supports Active Play, Flexible Storage for Essentials",
-        "image": "https://m.media-amazon.com/images/I/41bL9S3tNRL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0D9D1BGPF?tag=kidsbayarea0d-20&ascsubtag=kba-tweens-8-12",
-        "price": "$45.98"
+        "asin": "B07RPKTV14",
+        "title": "Opard Plastic Water Bottle BPA Free for School Sport Travel (Zip 20oz) | Dishwasher Safe - Tritan - Flip-Top - Leakproof - Wide Mouth - Reusable - for Gym Hiking Commuting Outdoor Kids",
+        "image": "https://m.media-amazon.com/images/I/41NWJaIXPUL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B07RPKTV14?tag=kidsbayarea0d-20&ascsubtag=kba-tweens-8-12",
+        "price": "$12.99"
       },
       {
-        "asin": "B0CJQWW8BP",
-        "title": "GRPSKCOS Boys Grip Socks 6 Pairs Kids Grip Socks Trampoline Sock Anti-Skid Ankle Sticky Sock for 2-13 Years Boys Girls(01 Black+Grey+Navy+Blue+Green+Dark Purple, 6-9 Years)",
-        "image": "https://m.media-amazon.com/images/I/41YDVtjzhuL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0CJQWW8BP?tag=kidsbayarea0d-20&ascsubtag=kba-tweens-8-12",
-        "price": "$7.91"
+        "asin": "B0CB2FC2VZ",
+        "title": "Yilloog 150 Pcs Reflective Arm Bands Night Walking Running,Green | High Visibility Safety Bands for Runners Cyclists, Elastic Adjustable Straps for Ankle Wrist Arm, Reflector Outdoor Gear",
+        "image": "https://m.media-amazon.com/images/I/51bXMWFb4QL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0CB2FC2VZ?tag=kidsbayarea0d-20&ascsubtag=kba-tweens-8-12",
+        "price": "$45.99"
       },
       {
-        "asin": "B0BVTHPXLB",
-        "title": "FRIZCOL 3-in-1 Camping Fan - Portable Fans Rechargeable - 24000mAh Battery Powered Fan with Light & Remote for Indoor, Outdoor, Tent, Travel, Fishing, Jobsite, Gifts for Men Dad Him - Green",
-        "image": "https://m.media-amazon.com/images/I/51NiObDHKzL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0BVTHPXLB?tag=kidsbayarea0d-20&ascsubtag=kba-tweens-8-12",
-        "price": "$28.47"
+        "asin": "B0B2VPZ56J",
+        "title": "The Life Safety Pro Baby & Kids First Aid Kit | Grab-and-go first aid supplies for babies and kids. Child-sized, latex-free items packed for home, car, school or diaper bag.",
+        "image": "https://m.media-amazon.com/images/I/41QJifL8+zL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0B2VPZ56J?tag=kidsbayarea0d-20&ascsubtag=kba-tweens-8-12",
+        "price": "$47.98"
       }
     ]
   },
   "rainy-day": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
-      "indoor water table kids",
-      "rainy day window clings",
-      "magnetic wall play board",
-      "kids rain sound machine"
+      "magnetic wall tiles kids",
+      "indoor obstacle course kit",
+      "window painting stickers",
+      "foam pool table"
     ],
     "items": [
       {
-        "asin": "B0F2YSZ53T",
-        "title": "2026 Upgraded Water Table for Toddlers 1-3, Toddler Water Table with Automatic Water Cycle System, Water Table for Toddlers Fishing Kitchen, Role-Play Sand Water Table for Kids Ages 4-8 Kids Gift Toy",
-        "image": "https://m.media-amazon.com/images/I/51qQ43oJrnL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0F2YSZ53T?tag=kidsbayarea0d-20&ascsubtag=kba-rainy-day",
-        "price": "$18.99"
-      },
-      {
-        "asin": "B0CMWLJXVQ",
-        "title": "MDDRUIQI St Patricks Day Decorations - 105 PCS St Patricks Day Window Clings - Shamrock Stickers for Glass Reusable Static Spring Shamrock Decorations | St Patricks Day Decor",
-        "image": "https://m.media-amazon.com/images/I/51LX98oeeaL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0CMWLJXVQ?tag=kidsbayarea0d-20&ascsubtag=kba-rainy-day",
-        "price": "$7.99"
-      },
-      {
-        "asin": "B0GYXYTYV2",
-        "title": "Ferrolign Magnet Board for Kids: 24 x 16 in Magnetic Tile Play Wall | Rigid 1 mm Steel and Soft Silicone Edges Create a Stable, Kid-friendly Wall Surface for Magnetic Building Tile Play.",
-        "image": "https://m.media-amazon.com/images/I/41+BuIXJ-DL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0GYXYTYV2?tag=kidsbayarea0d-20&ascsubtag=kba-rainy-day",
+        "asin": "B0GYZC9S4F",
+        "title": "Ferrolign Kids Magnetic Board for Wall: 24 x 16 in Magnetic Tile Play Wall | Rigid 1 mm Steel and Soft Silicone Edges Create a Stable, Kid-friendly Wall Surface for Magnetic Building Tile Play.",
+        "image": "https://m.media-amazon.com/images/I/41zD5p9Z8ML._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0GYZC9S4F?tag=kidsbayarea0d-20&ascsubtag=kba-rainy-day",
         "price": "$39.99"
       },
       {
-        "asin": "B07RWRJ4XW",
-        "title": "Magicteam Sound White Noise Machine with 20 Non Looping Natural Soothing Sounds and Memory Function 32 Levels of Volume Powered by AC or USB and Sleep Sound Timer Therapy for Baby Kids Adults",
-        "image": "https://m.media-amazon.com/images/I/41BihT8-DNL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B07RWRJ4XW?tag=kidsbayarea0d-20&ascsubtag=kba-rainy-day",
-        "price": "$18.39"
+        "asin": "B0GWLCDD8J",
+        "title": "JOVA Plat-Act 4-in-1 Balance Beam & Stepping Stones for Kids Ages 3+, Obstacle Course Toy with Ring Toss & Flag Game, Non-Slip & Easy to Store & Clean, Indoor Outdoor Balance Play for Kids",
+        "image": "https://m.media-amazon.com/images/I/51y3IL13XgL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0GWLCDD8J?tag=kidsbayarea0d-20&ascsubtag=kba-rainy-day",
+        "price": "$45.99"
+      },
+      {
+        "asin": "B0DWMQK2MP",
+        "title": "goldentime Create Your Own Fun Window Art Kit for Kids Ages 6+ Including 14 DIY Suncatchers with 10 Paints, Glitter & Googly Eyes –Perfect Kids Window Painting Craft Kit for DIY Window Stickers",
+        "image": "https://m.media-amazon.com/images/I/51qcU4C6KdL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0DWMQK2MP?tag=kidsbayarea0d-20&ascsubtag=kba-rainy-day",
+        "price": "$15.99"
+      },
+      {
+        "asin": "B0GZSYNP11",
+        "title": "8ft Billiard Pool Table Insert, Waterproof Foam Mat for Dining Conversion | 7ft/8ft Foldable & Removable Cover Hard Top, Pool Table Topper Dining/Game Protection Foam Mat with Zipper, Black",
+        "image": "https://m.media-amazon.com/images/I/41pXr4ZaymL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0GZSYNP11?tag=kidsbayarea0d-20&ascsubtag=kba-rainy-day",
+        "price": "$69.99"
       }
     ]
   },
   "birthday-party": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
-      "kids birthday party tableware set",
-      "balloon arch kit easy setup",
-      "reusable party favor jars",
-      "edible party favor containers"
+      "disposable party tableware kids",
+      "custom birthday name banner",
+      "mini bubble machine table",
+      "disposable camera party favor"
     ],
     "items": [
       {
-        "asin": "B0GXJ4R6CD",
-        "title": "Happy Birthday Decorations, 175Pcs Happy Birthday Party Supplies Paper Plates and Napkins Sets, Birthday Dots Design Disposable Birthday Party Tableware Set for Boys Girls Party Decorations, Serves 25",
-        "image": "https://m.media-amazon.com/images/I/51ZHnuYnAZL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0GXJ4R6CD?tag=kidsbayarea0d-20&ascsubtag=kba-birthday-party",
-        "price": "$23.99"
+        "asin": "B0FM3PDV83",
+        "title": "PAMMYAN Gingerbread Party Plates Set, 177 Pcs Gingerbread Man House Paper Plates for Kids Christmas Party, Disposable Holiday Tableware for School Classroom Winter Xmas Party Supplies",
+        "image": "https://m.media-amazon.com/images/I/51ASq2JgCUL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0FM3PDV83?tag=kidsbayarea0d-20&ascsubtag=kba-birthday-party",
+        "price": "$25.99"
       },
       {
-        "asin": "B086X6KLBG",
-        "title": "Chamvis Balloon Arch Kit, 9FT Height & 10FT Width Adjustable Balloon Arch Stand Frame Garland Stand: Wedding Baby Shower Birthday Photo Backdrop",
-        "image": "https://m.media-amazon.com/images/I/51xX+9Ia2qL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B086X6KLBG?tag=kidsbayarea0d-20&ascsubtag=kba-birthday-party",
-        "price": "$18.69"
+        "asin": "B0BVZYN4H8",
+        "title": "Uorbmaio White Happy Birthday Bunting with Name: Custom Garlands with 2 set 26 Letters to Spell Name or Words DIY Birthday Banner",
+        "image": "https://m.media-amazon.com/images/I/41xiDODbtqL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0BVZYN4H8?tag=kidsbayarea0d-20&ascsubtag=kba-birthday-party",
+        "price": "$8.99"
       },
       {
-        "asin": "B0BP28B5DW",
-        "title": "Thenshop 36 Pcs Honey Bear Bottles Plastic Empty Squeeze Jars,350 Ml/ 12 Oz | Honeybear Cute Empty Container Bulk with Yellow Flip Lid for Syrup Sauce Juice,Clear Reusable Jars for Party Favors",
-        "image": "https://m.media-amazon.com/images/I/51LgugKtp6L._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0BP28B5DW?tag=kidsbayarea0d-20&ascsubtag=kba-birthday-party",
-        "price": "$50.99"
+        "asin": "B09WF4Q7J2",
+        "title": "Great Northern Popcorn Mini Gumball Machine, Pink, 11\" | Vintage Bubble Gum Ball or Candy Dispenser with Glass Globe, Metal Base, and Free Spin Coin Mechanism",
+        "image": "https://m.media-amazon.com/images/I/31L-mLuQCzL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B09WF4Q7J2?tag=kidsbayarea0d-20&ascsubtag=kba-birthday-party",
+        "price": "$30.23"
       },
       {
-        "asin": "B09Q3DFMWN",
-        "title": "Okllen 36 Pack Acrylic Boxes with Lid, Clear Square Cubes Treat Gift Boxes Candy Storage Container for Candy, Little Trinkets, Jewelry, Party Favor, 2''x2''x2''/5x5x5CM",
-        "image": "https://m.media-amazon.com/images/I/5151KWhwHML._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B09Q3DFMWN?tag=kidsbayarea0d-20&ascsubtag=kba-birthday-party",
-        "price": "$19.99"
+        "asin": "B07D3F8XG7",
+        "title": "FUJIFILM QuickSnap 400 27 Exposures Disposable Camera 10-Pack Photo Bundle | For Parties, Travel & Everyday Snapshots",
+        "image": "https://m.media-amazon.com/images/I/51Wy6Y-2AEL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B07D3F8XG7?tag=kidsbayarea0d-20&ascsubtag=kba-birthday-party",
+        "price": "$184.54"
       }
     ]
   },
   "indoor-playgrounds": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
-      "kids grip socks",
-      "spill proof water bottle",
-      "portable hand sanitizer",
-      "reusable wipe packets"
+      "non slip kids socks",
+      "reusable snack pouches kids",
+      "portable mini fan kids",
+      "compact hand sanitizer wipes"
     ],
     "items": [
       {
-        "asin": "B0DB8YG2TW",
-        "title": "GRPSKCOS Non Slip Toddler Socks 15 Pairs Toddler Grip Anti Skid Low Cut Socks for Boys Girls（#1 Black + White + Light grey, 1-3T）",
+        "asin": "B0DB8WKZYQ",
+        "title": "GRPSKCOS Non Slip Toddler Socks 15 Pairs Toddler Grip Anti Skid Low Cut Socks for Boys Girls（#1 Black + White + Light grey, 3-5T）",
         "image": "https://m.media-amazon.com/images/I/41p04bPWg0L._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0DB8YG2TW?tag=kidsbayarea0d-20&ascsubtag=kba-indoor-playgrounds",
-        "price": "$8.46"
+        "url": "https://www.amazon.com/dp/B0DB8WKZYQ?tag=kidsbayarea0d-20&ascsubtag=kba-indoor-playgrounds",
+        "price": "$11.33"
       },
       {
-        "asin": "B0BZYCJK89",
-        "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friendly | Push-Button Lid | Carry Loop | Triple-Wall Insulated",
-        "image": "https://m.media-amazon.com/images/I/21-YtAMZo2L._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0BZYCJK89?tag=kidsbayarea0d-20&ascsubtag=kba-indoor-playgrounds",
-        "price": "$24.00"
+        "asin": "B08SRSWFY6",
+        "title": "Simple Modern Reusable Baby Food Pouches for Toddlers | 5oz | Assorted | Joey Refillable Squeeze Pouches for Applesauce, Yogurt & Puree | Freezer & Food Safe, BPA-Free | 10-Pack, Assorted",
+        "image": "https://m.media-amazon.com/images/I/4162LqySokL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B08SRSWFY6?tag=kidsbayarea0d-20&ascsubtag=kba-indoor-playgrounds",
+        "price": "$11.99"
       },
       {
-        "asin": "B01BOWFQTW",
-        "title": "Purell Advanced Hand Sanitizer Variety Pack, Naturals and Refreshing Gel, 1 Fl Oz Travel Size Flip-Cap Bottle with Jelly Wrap Carrier (Pack of 8) - 3900-09-ECSC",
-        "image": "https://m.media-amazon.com/images/I/517McwJvNWL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B01BOWFQTW?tag=kidsbayarea0d-20&ascsubtag=kba-indoor-playgrounds",
-        "price": "$14.82"
+        "asin": "B0GDDNRQ4M",
+        "title": "SWEETFULL Portable Handheld Fan, Mini Rechargeable Personal Hand Fan | Strong Airflow, Pocket-Sized, Up to 12H, 5 Speeds, Quiet Cooling Travel Essentials, Cute Gifts for Women, Girls, Lash, Makeup",
+        "image": "https://m.media-amazon.com/images/I/31+NBUtM-HL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0GDDNRQ4M?tag=kidsbayarea0d-20&ascsubtag=kba-indoor-playgrounds",
+        "price": "$12.59"
       },
       {
-        "asin": "B0CKZC3JHB",
-        "title": "Timgle 300 Pack Individually Wrapped Wet Wipes Bulk Travel Size, White | Unscented Hand Wipes Packets, Wet wipes Clean Hands Quickly, Travel Homeless Restaurant Barbecue Wedding Supplies",
-        "image": "https://m.media-amazon.com/images/I/41Xz48+FOwL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0CKZC3JHB?tag=kidsbayarea0d-20&ascsubtag=kba-indoor-playgrounds",
-        "price": "$32.99"
+        "asin": "B0FHX1PTYY",
+        "title": "Impossibly Compact Travel Antibacterial Wipes Hand Sanitizer - 99% Water and Aloe - Safe for Sensitive Skin Hand Wipes - Travel Essentials For Adults & Kids, 10 Pack Total, 60 Travel Sanitizing Wipes",
+        "image": "https://m.media-amazon.com/images/I/512ko3rYVzL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0FHX1PTYY?tag=kidsbayarea0d-20&ascsubtag=kba-indoor-playgrounds",
+        "price": "$7.99"
       }
     ]
   },
   "family-favorites": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
-      "reusable snack bag kids",
-      "portable travel water bottle",
-      "silicone car seat gap filler",
-      "compact wet wipe dispenser"
+      "reusable snack containers kids",
+      "kids travel water bottle",
+      "portable travel hand sanitizer",
+      "disposable wipes for kids"
     ],
     "items": [
       {
-        "asin": "B0BYZZXW8Y",
-        "title": "10 Pack Dishwasher Safe Reusable PEVA Food Storage Bags, Leak proof Reusable Freezer Bags for Food Storage Home Organization Traval & Make-up BPA FREE for Food Storage Home BPA FREE for Salad Fruit",
-        "image": "https://m.media-amazon.com/images/I/51eu8RPnR6L._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0BYZZXW8Y?tag=kidsbayarea0d-20&ascsubtag=kba-family-favorites",
-        "price": "$9.85"
+        "asin": "B0F4CWHVXF",
+        "title": "Munchpods Reusable Snack Containers with Lids 20 Pack (40 Pieces) Portion control, Snack Pack Containers 2 Double Compartment Snack Containers On the Go Meals, Camping Snack Tray Prep",
+        "image": "https://m.media-amazon.com/images/I/51WD62EkjAL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0F4CWHVXF?tag=kidsbayarea0d-20&ascsubtag=kba-family-favorites",
+        "price": "$8.98"
       },
       {
-        "asin": "B0C58GZHRX",
-        "title": "TakeToday Collapsible Water Bottles with Straw for Travel, 21oz, Black | BPA free, Platinum Silicone Foldable bottle with Leak-proof Lid, Wide Mouth, Carry Strap, for Outdoor, flights",
-        "image": "https://m.media-amazon.com/images/I/31mxsJfYjtL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0C58GZHRX?tag=kidsbayarea0d-20&ascsubtag=kba-family-favorites",
-        "price": "$15.29"
+        "asin": "B0CRC8MQZL",
+        "title": "Owala FreeSip Kids Stainless Steel Water Bottle 16 oz Blue Citrus | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friendly | Push-Button Lid | Carry Loop | Triple-Wall Insulated",
+        "image": "https://m.media-amazon.com/images/I/21XA0cYUSzL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0CRC8MQZL?tag=kidsbayarea0d-20&ascsubtag=kba-family-favorites",
+        "price": "$20.00"
       },
       {
-        "asin": "B0CJRVK5Q1",
-        "title": "Hiseanllo Car Seat Gap Filler 2 Pack, Universal Fit PU Leather Car Seat Gap Plug to Fill The Gap Between Seat and Console, Car Seat Crevice Blocker Stop Things from Dropping",
-        "image": "https://m.media-amazon.com/images/I/41JnTsAe21L._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0CJRVK5Q1?tag=kidsbayarea0d-20&ascsubtag=kba-family-favorites",
-        "price": "$7.99"
+        "asin": "B0B4BM18DW",
+        "title": "Germ-X Original Hand Sanitizer, 2 Fl Oz (Pack of 6), Less Drying Moisturizing Gel with Vitamin E, No Rinse Formula, Display Pack, Mini Travel Size for On-The-Go",
+        "image": "https://m.media-amazon.com/images/I/419ZQ6VNWsL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0B4BM18DW?tag=kidsbayarea0d-20&ascsubtag=kba-family-favorites",
+        "price": "$10.92"
       },
       {
-        "asin": "B09VFPTK7N",
-        "title": "Wipes Dispenser, Wipe Holder for Baby & Adult, Seposeve Refillable Baby Wipe Container, Keeps Wipes Clean. Non-Slip, Easy Pull Wipes Pouch Case, Grey",
-        "image": "https://m.media-amazon.com/images/I/31rzqquxEvL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B09VFPTK7N?tag=kidsbayarea0d-20&ascsubtag=kba-family-favorites",
-        "price": "$8.99"
+        "asin": "B003FGE1TC",
+        "title": "Flushable Wipes for Baby and Kids by Kandoo, Sensitive and Unscented Formula, Hypoallergenic Potty Training Wet Cleansing Cloths, 42 Count, Pack of 12",
+        "image": "https://m.media-amazon.com/images/I/518IOStdreL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B003FGE1TC?tag=kidsbayarea0d-20&ascsubtag=kba-family-favorites",
+        "price": "$24.42"
       }
     ]
   },
   "free": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
-      "reusable snack bags kids",
-      "portable hand sanitizer spray",
-      "kids headlamp night park",
-      "microfiber towel quick dry"
+      "waterproof picnic blanket family",
+      "bubble machine kids outdoor",
+      "reusable water bottle kids leakproof",
+      "portable fan clip on hat"
     ],
     "items": [
       {
-        "asin": "B0FPQSP539",
-        "title": "Chumia 6 Pack Reusable Snack Bags for Kids, Washable Sandwich & Food Storage Pouches, Dual-layer Silicone Lined Lunch Bags with Zipper for School & Travel(Astronaut,6.9 x 3.7 Inches)",
-        "image": "https://m.media-amazon.com/images/I/51h1UZHZUlL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0FPQSP539?tag=kidsbayarea0d-20&ascsubtag=kba-free",
-        "price": "$11.99"
+        "asin": "B0FC2HQHQ4",
+        "title": "Genovega Waterproof Picnic Blanket Beach Outdoor Camping Mat Rug Extra Large Foldable Cute Big Travel Essential Accessories Gift Park Patio Lawn Garden Grass Play Music Festival Concert Must Have",
+        "image": "https://m.media-amazon.com/images/I/51sAw161TpL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0FC2HQHQ4?tag=kidsbayarea0d-20&ascsubtag=kba-free",
+        "price": "$28.99"
       },
       {
-        "asin": "B0DZ5TQSP5",
-        "title": "6 Pcs Hand Sanitizer Spray, Travel Size, 5 Scents | Portable Power Mist, Sweet Strawberry, Tranquil Lavender, Refreshing Aloe, Joyful Vanilla and Cute Pumpkin",
-        "image": "https://m.media-amazon.com/images/I/41XMv70482L._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0DZ5TQSP5?tag=kidsbayarea0d-20&ascsubtag=kba-free",
-        "price": "$22.03"
+        "asin": "B0DPQBS27W",
+        "title": "Upgraded Bubble Machine Outdoor Toys for Kids & Wedding Party | Auto Rotation,Type-C Rechargeable,Remote Control,RGB Lights",
+        "image": "https://m.media-amazon.com/images/I/51auWKOPBgL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0DPQBS27W?tag=kidsbayarea0d-20&ascsubtag=kba-free",
+        "price": "$34.99"
       },
       {
-        "asin": "B0F7QC6T9G",
-        "title": "Niovexium LED Dinosaur Headlamp for Kids, Children's Toy Flashlight T-Rex Dinosaur Toys for Age 3 4 5 6 7 8 9 Years Old Kids, Camping Hiking Gear for Boys Girls",
-        "image": "https://m.media-amazon.com/images/I/41FzVAk8taL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0F7QC6T9G?tag=kidsbayarea0d-20&ascsubtag=kba-free",
+        "asin": "B0H29RD6HC",
+        "title": "Portable Silent Mini Bladeless Fan Clip On, Small Fan Clip on for Shirt & Waist, Adjustable 3-Speed Suspended Whirlwind Fans, For Outdoor & Travel & Office, Travel Accessories, Gift (Black)",
+        "image": "https://m.media-amazon.com/images/I/415YKCoZkaL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0H29RD6HC?tag=kidsbayarea0d-20&ascsubtag=kba-free",
         "price": "$15.99"
       },
       {
-        "asin": "B01K1TX77W",
-        "title": "Rainleaf Microfiber Towel Quick Dry Camping & Travel & Gym Towel. Compact | Super Absorbent, Lightweight, Fast Drying. Suitable for Beach, Bath, Backpacking, Hiking, Swim. Army Green, 48 x 24 in",
-        "image": "https://m.media-amazon.com/images/I/413GIivs5EL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B01K1TX77W?tag=kidsbayarea0d-20&ascsubtag=kba-free",
-        "price": "$12.99"
+        "asin": "B08HGY1Q4K",
+        "title": "ZAZE Extra Large Picnic Outdoor Blanket, 80''x80'' Waterproof Foldable Blankets Gingham Picnic Mat for Beach, Camping Grass Lawn Park Accessories Cute Couple Gifts Ideas Wedding Registry(Green White)",
+        "image": "https://m.media-amazon.com/images/I/51k133WJ0ZL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B08HGY1Q4K?tag=kidsbayarea0d-20&ascsubtag=kba-free",
+        "price": "$29.99"
       }
     ]
   },
   "water-outing": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
       "kids water shoes",
       "waterproof phone pouch",
-      "toddler swim diapers",
-      "kids waterproof bandana"
+      "kids swim diaper",
+      "reusable swim wipes"
     ],
     "items": [
       {
@@ -379,79 +379,79 @@ export const amazonProducts: Record<string, AmazonPicksData> = {
         "title": "SEEKWAY Barefoot Water Shoes for Kids - Wide Toe Box and Quick-Dry Sand Shoes Toddler for Hiking Swim Beach Pool Kayak Sport Accessories, Camping Essentials Non-Slip for Boys Girls Sizes",
         "image": "https://m.media-amazon.com/images/I/517UD1r6AlL._SL160_.jpg",
         "url": "https://www.amazon.com/dp/B0D6GMXZ6X?tag=kidsbayarea0d-20&ascsubtag=kba-water-outing",
-        "price": "$11.81"
+        "price": "$12.43"
       },
       {
         "asin": "B079HV3TC9",
         "title": "Hiearcool Waterproof Phone Pouch, Waterproof Phone Case, Black&Green 2-Pack | Durable Multilayer IPX8 Protection; Touchscreen Access and Fit Up to 8.9 Inches; Cruise Essentials 2026 for Beach and Pool",
         "image": "https://m.media-amazon.com/images/I/51+k2TQ28hL._SL160_.jpg",
         "url": "https://www.amazon.com/dp/B079HV3TC9?tag=kidsbayarea0d-20&ascsubtag=kba-water-outing",
-        "price": "$7.58"
+        "price": "$9.99"
       },
       {
-        "asin": "B0GMS6LJ93",
-        "title": "Pampers Splashers Swim Diapers, Size 6+, 15 Count, Disposable Swim Diapers, Contains Mess, No Swell",
-        "image": "https://m.media-amazon.com/images/I/51Ce66UkBNL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0GMS6LJ93?tag=kidsbayarea0d-20&ascsubtag=kba-water-outing",
+        "asin": "B0795WF49L",
+        "title": "Pampers Splashers Swim Diapers, Size 4, 18 Count, Disposable Swim Diapers, Contains Mess, No Swell",
+        "image": "https://m.media-amazon.com/images/I/51snOzYrWiL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0795WF49L?tag=kidsbayarea0d-20&ascsubtag=kba-water-outing",
         "price": "$9.97"
       },
       {
-        "asin": "B0D1RDGTQ6",
-        "title": "Drybble Bandana Bibs – Waterproof Lining Organic Cotton Drool Bib – Adjustable Bibs for Adults and Children, Snap Closure (Marine, Child)",
-        "image": "https://m.media-amazon.com/images/I/41E6YbMRY+L._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0D1RDGTQ6?tag=kidsbayarea0d-20&ascsubtag=kba-water-outing",
-        "price": "$34.95"
+        "asin": "B00374FAUQ",
+        "title": "Foggies Anti-Fog Towelettes 6-Pack | 2-in-1 Lens Cleaner & Anti-Fog Wipe | Cleans and Defogs Goggles, Glasses & Masks | Reusable Wipes for Swim, Scuba & Sports Lens",
+        "image": "https://m.media-amazon.com/images/I/31SRmoKT4+L._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B00374FAUQ?tag=kidsbayarea0d-20&ascsubtag=kba-water-outing",
+        "price": "$7.99"
       }
     ]
   },
   "trail-day": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
-      "kids hiking socks moisture wicking",
-      "kids headlamp lightweight rechargeable",
-      "kids trail gaiters waterproof",
-      "kids emergency blanket lightweight"
+      "kids hiking rain poncho",
+      "kids trail snack pouch",
+      "kids headlamp with red light",
+      "kids trail marker flag"
     ],
     "items": [
       {
-        "asin": "B0CDGBLKR9",
-        "title": "LINEMIN Kids Merino Wool Hiking Socks Toddlers Boys Girls Winter Warm Thick Thermal Boot Cushion Crew Socks 6 Pairs (8-12 Years, Mix Color Hiking Socks)",
-        "image": "https://m.media-amazon.com/images/I/514n7cjsfGL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0CDGBLKR9?tag=kidsbayarea0d-20&ascsubtag=kba-trail-day",
-        "price": "$8.11"
+        "asin": "B07YKK8VKP",
+        "title": "SaphiRose Kids Rain Poncho, Waterproof Hooded Lightweight Packable Raincoat | Waterproof Breathable Polyester, Ages 3-13, Packable Storage Pouch, Snap Cuffs Zip Pocket, Fun Cartoon Prints Kids Love",
+        "image": "https://m.media-amazon.com/images/I/31kw6Nc9ouL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B07YKK8VKP?tag=kidsbayarea0d-20&ascsubtag=kba-trail-day",
+        "price": "$19.99"
       },
       {
-        "asin": "B0FPDZ25YX",
-        "title": "EverBrite 2 Pack Rechargeable Kids Headlamp, with RGB LED Light Mode | RGB Modes, 3 Modes, Adjustable Headband, Lightweight Head Lamp for Kids Camping, Reading, Hiking, Gift for Kids",
-        "image": "https://m.media-amazon.com/images/I/41xGaewRxXL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0FPDZ25YX?tag=kidsbayarea0d-20&ascsubtag=kba-trail-day",
-        "price": "$15.59"
+        "asin": "B07D5BCH7D",
+        "title": "Nature's Garden Trail Mix Snack Pack 28.8oz (24x1.2oz), Individual Servings | Plant-Based, Gluten-Free Nut & Fruit Blend with Cranberries, Non-GMO Daily Snack for Adults & Kids, Lunch for School & Office",
+        "image": "https://m.media-amazon.com/images/I/51wRFIK31mL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B07D5BCH7D?tag=kidsbayarea0d-20&ascsubtag=kba-trail-day",
+        "price": "$23.99"
       },
       {
-        "asin": "B07MDGHH8C",
-        "title": "HomDSim Children Leg Gaiters Outdoor Waterproof Snow Gaiter for Kids Hiking Climbing Hunting Leg Cover Shoes Gaiters",
-        "image": "https://m.media-amazon.com/images/I/41qkNxn1apL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B07MDGHH8C?tag=kidsbayarea0d-20&ascsubtag=kba-trail-day",
-        "price": "$18.96"
+        "asin": "B09WDGNHCY",
+        "title": "EverBrite Headlamp, 5 Pack LED Head Lamp for Kids & Adults, Red Light | Batteries Included, 300 Lumens, White Red & Green Light Modes, Memory Function, Adjustable Beam, Camping, Hiking, Emergency",
+        "image": "https://m.media-amazon.com/images/I/51HD8XXqIPL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B09WDGNHCY?tag=kidsbayarea0d-20&ascsubtag=kba-trail-day",
+        "price": "$23.99"
       },
       {
-        "asin": "B07GLCYR5S",
-        "title": "QIO CHUANG Emergency Mylar Thermal Blankets 4 Packs Survival Kit 84''x55'' | Space Blanket for Outdoor Activities First Aid Car Kit for Camping Hiking Survival, Bug Out Bag, Marathons Essentials",
-        "image": "https://m.media-amazon.com/images/I/51bDmCsA04L._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B07GLCYR5S?tag=kidsbayarea0d-20&ascsubtag=kba-trail-day",
-        "price": "$17.97"
+        "asin": "B0DPZZ9YM8",
+        "title": "MECCANIXITY Bike Flags Replacement, 17 x 8.6 Inch Triangle Waterproof Bicycle Safety Flag Warning Signs for Bicycle Electric Car Outdoor Tent (Red, Pack of 5)",
+        "image": "https://m.media-amazon.com/images/I/31Otx1ERPrL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0DPZZ9YM8?tag=kidsbayarea0d-20&ascsubtag=kba-trail-day",
+        "price": "$12.69"
       }
     ]
   },
   "animal-encounter": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
       "kids binoculars",
+      "kids animal field guide",
       "kids bug net",
-      "reusable water bottle",
-      "portable hand wash"
+      "kids magnifying glass"
     ],
     "items": [
       {
@@ -459,7 +459,14 @@ export const amazonProducts: Record<string, AmazonPicksData> = {
         "title": "Binoculars for Kids - Vibrant Green Blue - Real Kids Binoculars Ages 4-8 | Real 8x21 Optics, Soft Rubber Grip for Small Hands, Includes 40-Bird Sticker Book, Toddler Binoculars, Outdoor Gifts for Boys",
         "image": "https://m.media-amazon.com/images/I/513C1qpyltL._SL160_.jpg",
         "url": "https://www.amazon.com/dp/B07R53W4P6?tag=kidsbayarea0d-20&ascsubtag=kba-animal-encounter",
-        "price": "$19.99"
+        "price": "$24.99"
+      },
+      {
+        "asin": "074408511X",
+        "title": "Weird and Wonderful Nature: Tales of More Than 100 Unique Animals, Plants, and Phenomena (DK Treasures)",
+        "image": "https://m.media-amazon.com/images/I/51E7FZcfEdL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/074408511X?tag=kidsbayarea0d-20&ascsubtag=kba-animal-encounter",
+        "price": "$14.13"
       },
       {
         "asin": "B0CZL3J92X",
@@ -469,109 +476,102 @@ export const amazonProducts: Record<string, AmazonPicksData> = {
         "price": "$5.79"
       },
       {
-        "asin": "B085DV8T75",
-        "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow",
-        "image": "https://m.media-amazon.com/images/I/31X3Q0H9YyL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B085DV8T75?tag=kidsbayarea0d-20&ascsubtag=kba-animal-encounter",
-        "price": "$22.79"
-      },
-      {
-        "asin": "B079KPDP31",
-        "title": "SereneLife Portable Hand Wash Sink Station | Enjoy Convenient Hand Washing Without Fixed Plumbing for Events, Camping & Worksites | 19L Water Tank, Foot Pump, 3L Soap Dispenser, Wheels & Towel Holder",
-        "image": "https://m.media-amazon.com/images/I/21vKv3+q3bL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B079KPDP31?tag=kidsbayarea0d-20&ascsubtag=kba-animal-encounter",
-        "price": "$72.99"
+        "asin": "B07CWMYWGW",
+        "title": "Ocim 2 Pack Magnifying Glass,75mm 10X Handheld Shatterproof Magnifier Lens with Non-Slip Rubber Handle for Seniors/Kids Reading & Science/Explore,Large",
+        "image": "https://m.media-amazon.com/images/I/41BbPVfqezL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B07CWMYWGW?tag=kidsbayarea0d-20&ascsubtag=kba-animal-encounter",
+        "price": "$9.99"
       }
     ]
   },
   "museum-day": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
-      "kids museum scavenger hunt book",
-      "portable digital voice recorder kids",
-      "reusable snack pouches with zipper",
-      "kids portable power bank small"
+      "kids museum scavenger hunt journal",
+      "toddler museum activity kit",
+      "kids portable lap desk",
+      "toddler museum snack pouch"
     ],
     "items": [
       {
-        "asin": "0989226727",
-        "title": "Mission London: A Scavenger Hunt Adventure (Travel Guide For Kids)",
-        "image": "https://m.media-amazon.com/images/I/51pG6FDwrML._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/0989226727?tag=kidsbayarea0d-20&ascsubtag=kba-museum-day",
-        "price": "$10.77"
+        "asin": "B08HJ5HJWL",
+        "title": "Interactive Hiking Journal for Kids: Hiking Games, Scavenger Hunts, Sketch Spots and More for Nature Exploration",
+        "image": "https://m.media-amazon.com/images/I/515HxX2rghL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B08HJ5HJWL?tag=kidsbayarea0d-20&ascsubtag=kba-museum-day",
+        "price": "$8.66"
       },
       {
-        "asin": "B0749MTY18",
-        "title": "Talking Products, Voice Pad Voice Recorder, Communication Sound Button for Kids, 40 Seconds Recording. Sensory Learning Resource for Practising Phonics and Speaking and Listening Activities in School",
-        "image": "https://m.media-amazon.com/images/I/41rvp8brg2L._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0749MTY18?tag=kidsbayarea0d-20&ascsubtag=kba-museum-day",
-        "price": "$17.95"
+        "asin": "B0CWZ7BPBS",
+        "title": "Cupkin A Day at The Museum Coloring & Sticker Activity Book | 500+ Stickers | The Original Lay-Flat Sticker Book | Spiral Binding | 100% Hand Drawn (No AI) | Dino & Art Discovery | Arts & Crafts for Kids",
+        "image": "https://m.media-amazon.com/images/I/51rmxnOUJUL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0CWZ7BPBS?tag=kidsbayarea0d-20&ascsubtag=kba-museum-day",
+        "price": "$16.98"
       },
       {
-        "asin": "B0FPQV1245",
-        "title": "Chumia 6 Pack Reusable Snack Bags for Kids, Washable Sandwich & Food Storage Pouches, Dual-layer Silicone Lined Lunch Bags with Zipper for School & Travel(Fruit,6.9 x 3.7 Inches)",
-        "image": "https://m.media-amazon.com/images/I/51XPkvfnOvL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0FPQV1245?tag=kidsbayarea0d-20&ascsubtag=kba-museum-day",
-        "price": "$12.99"
+        "asin": "B0B8QCWWKB",
+        "title": "LAPGEAR MyStyle Lap Desk – Space Odyssey, Fits 15.6” Laptops | Dual-Bolster Microbead Cushion, Built-In Carry Handle, Ergonomic Curved Front Edge",
+        "image": "https://m.media-amazon.com/images/I/41XU5R-yTbL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0B8QCWWKB?tag=kidsbayarea0d-20&ascsubtag=kba-museum-day",
+        "price": "$20.49"
       },
       {
-        "asin": "B0DR84888W",
-        "title": "VRURC Portable Charger,4 Built -in Cables Power Bank 10000mAh,Flight-Safe | Slim Travel Battery Pack,USB C In & Out,5 Outputs Compatible with iPhone 17/16/15, Samsung and Android Phones-1 Pack",
-        "image": "https://m.media-amazon.com/images/I/31J28ykZ3rL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0DR84888W?tag=kidsbayarea0d-20&ascsubtag=kba-museum-day",
-        "price": "$19.92"
+        "asin": "B0C5LQ99X5",
+        "title": "PandaEar Reusable Silicone Baby Food Pouches, 4 Pack Squeeze Pouches for Toddler Kids, BPA-Free Silicone Refillable Baby Food Storage, 5 oz",
+        "image": "https://m.media-amazon.com/images/I/41mutHwwnwL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0C5LQ99X5?tag=kidsbayarea0d-20&ascsubtag=kba-museum-day",
+        "price": "$9.99"
       }
     ]
   },
   "eat-out": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
       "reusable silicone placemat toddler",
-      "travel utensil set toddler",
-      "silicone suction bowl toddler",
-      "mess catcher bib toddler"
+      "travel high chair booster",
+      "portable nap time pillow",
+      "baby wipe dispenser compact"
     ],
     "items": [
       {
-        "asin": "B09MTH5QL8",
-        "title": "Moonkie Silicone Placemats for Baby & Kid, Stain-Proof Non-Slip Toddler Food Mats Eating Table Mat with 2 Packs",
-        "image": "https://m.media-amazon.com/images/I/21LV8pydTkL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B09MTH5QL8?tag=kidsbayarea0d-20&ascsubtag=kba-eat-out",
-        "price": "$11.99"
+        "asin": "B0CM8JBPTT",
+        "title": "Cutebe Silicone Placemat for Toddles Kids Non-Slip Reusable Portable Kids Placemats for Dinning Table Heat Resistant Placemats, Baby Placemat Stain Resistant Silicone Mat for Dining Table 3 Pack",
+        "image": "https://m.media-amazon.com/images/I/316jI1WOifL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0CM8JBPTT?tag=kidsbayarea0d-20&ascsubtag=kba-eat-out",
+        "price": "$7.69"
       },
       {
-        "asin": "B0CQPKRXSC",
-        "title": "OXO Tot On-The-Go Fork and Spoon Set, Opal | Utensils for Toddlers, Baby Food Utensils, Compact Travel Case, Stainless Steel, On-the-Go, Baby Registry, Dishwasher Safe",
-        "image": "https://m.media-amazon.com/images/I/31F9n7rmWvL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0CQPKRXSC?tag=kidsbayarea0d-20&ascsubtag=kba-eat-out",
-        "price": "$8.39"
+        "asin": "B087YKQP27",
+        "title": "Dreambaby Dining Booster Seat - Portable High Chair for Dining Table | Travel High Chair - Built-in Storage & Shoulder Strap - Three Point Harness - Easy Dining On The Go",
+        "image": "https://m.media-amazon.com/images/I/41bjT3OKT2L._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B087YKQP27?tag=kidsbayarea0d-20&ascsubtag=kba-eat-out",
+        "price": "$24.99"
       },
       {
-        "asin": "B0BFGY2B4D",
-        "title": "PandaEar 3 Pack Baby Bowls with Suction| Stay Put Silicone Food Bowl for Babies Kids Toddlers Infants| Food Grade Soft Safe BPA-Free Silicone (Multi-Color)",
-        "image": "https://m.media-amazon.com/images/I/31uPlOBGifL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0BFGY2B4D?tag=kidsbayarea0d-20&ascsubtag=kba-eat-out",
-        "price": "$8.48"
+        "asin": "B0CSMDRML2",
+        "title": "MORAIS Toddler Nap Mat with Pillow and Blanket - 52\" x 20\" Lightweight and Soft Nap Mats for Preschool, Daycare, Travel Sleeping Bags",
+        "image": "https://m.media-amazon.com/images/I/51v7o61lANL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0CSMDRML2?tag=kidsbayarea0d-20&ascsubtag=kba-eat-out",
+        "price": "$23.99"
       },
       {
-        "asin": "B0CWGR3BM1",
-        "title": "12 Pcs Waterproof Baby Bibs with Catcher Mess Proof Feeding Toddler Bibs | Adjustable Snaps Plastic Baby Eating Essential for Toddlers 6 to 36 Months",
-        "image": "https://m.media-amazon.com/images/I/51d1mJxi9rL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0CWGR3BM1?tag=kidsbayarea0d-20&ascsubtag=kba-eat-out",
-        "price": "$37.99"
+        "asin": "B0F2FNZQPX",
+        "title": "cephira Baby wipes dispenser，portable baby wipes holder for outdoor, Refillable baby wipes container, on the go wet wipe pouch for travel, resuable wipes dispenser for hiking (sage)",
+        "image": "https://m.media-amazon.com/images/I/41g7As2RFVL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0F2FNZQPX?tag=kidsbayarea0d-20&ascsubtag=kba-eat-out",
+        "price": "$5.99"
       }
     ]
   },
   "learn-enrich": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
       "magnetic tile building set",
-      "kids science experiment kit",
-      "kids dry erase wall",
-      "portable lap desk kids"
+      "kids microscope nature kit",
+      "sensory play kinetic sand",
+      "reusable sticker activity book"
     ],
     "items": [
       {
@@ -579,79 +579,79 @@ export const amazonProducts: Record<string, AmazonPicksData> = {
         "title": "PicassoTiles 100 Piece Magnetic Tiles, Clear 3D Building Blocks for Kids 3+ | No-limit scalable builds, hands-on magnet polarity fun, family group play, quick assemble & store, shape & color recognition",
         "image": "https://m.media-amazon.com/images/I/51Isiza6ghL._SL160_.jpg",
         "url": "https://www.amazon.com/dp/B00AU56C5W?tag=kidsbayarea0d-20&ascsubtag=kba-learn-enrich",
-        "price": "$27.99"
+        "price": "$39.99"
       },
       {
-        "asin": "B0C5MMYRJ3",
-        "title": "UNGLINGA 150 Experiments Science Kits for Kids Chemistry Lab S.T.E.MToys | Volcano, Crystal, Magic, Dig, Reation, Physics, Scientist Tools Set, Educational Project for Boys Girls Birthday Gifts Ideas",
-        "image": "https://m.media-amazon.com/images/I/51mH20OLAHL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0C5MMYRJ3?tag=kidsbayarea0d-20&ascsubtag=kba-learn-enrich",
-        "price": "$24.64"
+        "asin": "B09DVFG6JN",
+        "title": "Uarzt 58-Piece Kids Microscope Kit with Carrying Case, Beginner Science Set with Metal Parts, Prepared Slides and Accessories for Hands-On STEM, Experiment Toy for Kids Ages 5-12, Birthday Gift",
+        "image": "https://m.media-amazon.com/images/I/51mC5cUaPBL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B09DVFG6JN?tag=kidsbayarea0d-20&ascsubtag=kba-learn-enrich",
+        "price": "$40.99"
       },
       {
-        "asin": "B0DS6D6Q61",
-        "title": "LACQWO Magnetic Whiteboard Wall Arch Decal 39.3\"x17.5\" Adhesive Magnetic Dry Erase White Board Sticker with 36 Magnet Letter Removable Contact Paper Peel and Stick Whiteboard Wallpaper Roll",
-        "image": "https://m.media-amazon.com/images/I/51xA4WLBpXL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0DS6D6Q61?tag=kidsbayarea0d-20&ascsubtag=kba-learn-enrich",
-        "price": "$23.74"
+        "asin": "B07VLBWKWQ",
+        "title": "Kinetic Sand 2lb Brown, Moldable Play Sand Sensory Toys, Ages 3+ | Squish, Mold, Shape & Flow Play Sand, Resealable Bag for Easy Storage, Creative Open-Ended Play, Birthday Gifts for Kids",
+        "image": "https://m.media-amazon.com/images/I/51K62Nlf4RL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B07VLBWKWQ?tag=kidsbayarea0d-20&ascsubtag=kba-learn-enrich",
+        "price": "$10.99"
       },
       {
-        "asin": "B0GL4J7FX2",
-        "title": "HearthSong Foldable Lap Desk for Kids with Storage - Ideal Floor Desk for Drawing, Studying, Portable Folding Travel Lap Table, Versatile Bed Desk & Lap Tray, 17\" L x 12\" W x 7½\"H - Green",
-        "image": "https://m.media-amazon.com/images/I/4165xIixj0L._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0GL4J7FX2?tag=kidsbayarea0d-20&ascsubtag=kba-learn-enrich",
-        "price": "$15.99"
+        "asin": "B0G2M26YJ5",
+        "title": "CREATIVETREES 6 Sets Reusable Sticker Book for Toddlers 3-6, Jelly Stickers Book for Kids, Travel Sticker Activity Toys for Childs 3 4 5 6 Years Girls & Boys Best Gifts",
+        "image": "https://m.media-amazon.com/images/I/61I2CeovHoL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0G2M26YJ5?tag=kidsbayarea0d-20&ascsubtag=kba-learn-enrich",
+        "price": "$13.99"
       }
     ]
   },
   "shop": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
-      "magnetic learning tiles kids",
-      "portable wooden activity board",
-      "reusable snack container kids",
-      "portable nap pillow toddler"
+      "magnetic travel game kids",
+      "reusable snack containers toddler",
+      "portable folding table kids",
+      "silicone bibs for travel"
     ],
     "items": [
       {
-        "asin": "B0C81GG3LP",
-        "title": "flycoost Busy Board with LED Light Switches,Montessori Toys for 1-3Year Old | Toddlers Autism Wooden Portable Sensory Activity Board,Car & Airplane Travel toys Boy&Girl First Birthday Gift",
-        "image": "https://m.media-amazon.com/images/I/41xh6qqWTkL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0C81GG3LP?tag=kidsbayarea0d-20&ascsubtag=kba-shop",
-        "price": "$21.83"
+        "asin": "B01I41A58S",
+        "title": "Gamie Magnetic Board Travel Games for Kids, Includes 12 Retro Fun Games - 5\" Compact Design, Individually Boxed Travel Essentials for Kids 4-8, 8-12, Road Trip/Airplane/Camping, for All Ages",
+        "image": "https://m.media-amazon.com/images/I/61pXEGlVg9L._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B01I41A58S?tag=kidsbayarea0d-20&ascsubtag=kba-shop",
+        "price": "$25.64"
       },
       {
-        "asin": "B0F8QDG6ZD",
-        "title": "Tanjiae 8oz (1 CUP) Small Stainless Steel Snack Containers for Kids (4pack) | Reusable Easy Open Toddler Snack Containers with Silicone Lids | Stackable Toddler Lunch Box for Daycare, School and Travel",
-        "image": "https://m.media-amazon.com/images/I/41SebZptVIL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0F8QDG6ZD?tag=kidsbayarea0d-20&ascsubtag=kba-shop",
-        "price": "$11.55"
+        "asin": "B01GKZNWTO",
+        "title": "Munchkin Snack Catcher Snack Containers for Kids, No Spill, 2 Pack",
+        "image": "https://m.media-amazon.com/images/I/41g8ts6kPZL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B01GKZNWTO?tag=kidsbayarea0d-20&ascsubtag=kba-shop",
+        "price": "$5.99"
       },
       {
-        "asin": "B0CPS1ZMSF",
-        "title": "Lasoftan Toddler Nap Mat with Pillow and Blanket, Extra Large Rolled Napping Mats, Toddler Nap Mat for Boys Girls,Kids Sleeping Mat for Daycare, Preschool Travel Camping, Unicorn",
-        "image": "https://m.media-amazon.com/images/I/41muDhDG+aL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0CPS1ZMSF?tag=kidsbayarea0d-20&ascsubtag=kba-shop",
-        "price": "$29.98"
+        "asin": "B00E84CG1K",
+        "title": "Flash Furniture 20\"H Kids Folding Table & 4 Chairs, Ages 3-7, Multicolor | Daycare and Classroom, Children's Activity Table, Portable",
+        "image": "https://m.media-amazon.com/images/I/51dDU2omp5L._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B00E84CG1K?tag=kidsbayarea0d-20&ascsubtag=kba-shop",
+        "price": "$61.03"
       },
       {
-        "asin": "B0GZN2J5DR",
-        "title": "Magnetic Tiles Learn Letters Magnetic Building Blocks for Kids Ages 3-12 | Double-Sided Uppercase & Lowercase Magnetic Letter Preschool Learning Toys, Educational STEM Toys & Back to School Supplies",
-        "image": "https://m.media-amazon.com/images/I/51bpBkjFR4L._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0GZN2J5DR?tag=kidsbayarea0d-20&ascsubtag=kba-shop",
-        "price": "$22.78"
+        "asin": "B0CTDBSYHF",
+        "title": "Olababy Fold N Go Silicone Bib w/Travel Case, Waterproof, 2pk, Coral/Lilac | Lightweight Design for Infants, Toddlers 6-36 Mo BPA-Free Food-Grade Silicone. Eases Pressure Points & Bruising",
+        "image": "https://m.media-amazon.com/images/I/31MDOUeD5KL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0CTDBSYHF?tag=kidsbayarea0d-20&ascsubtag=kba-shop",
+        "price": "$21.49"
       }
     ]
   },
   "explore": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
       "kids hiking backpack",
-      "kids digital camera nature",
-      "reusable snack bags kids",
-      "kids first aid kit outdoor"
+      "kids travel activity kit car",
+      "reusable water bottle kids",
+      "kids compact first aid kit"
     ],
     "items": [
       {
@@ -659,68 +659,68 @@ export const amazonProducts: Record<string, AmazonPicksData> = {
         "title": "IVYGREEN Small Kids Hiking Backpack for Camping or Short Trip, Purple, S | Size: 15.0\" H x 9.0\" W x 5.0\" D. Made of Water-resistant Polyester Fabric",
         "image": "https://m.media-amazon.com/images/I/41pDufNyMnL._SL160_.jpg",
         "url": "https://www.amazon.com/dp/B0CKQW7R6F?tag=kidsbayarea0d-20&ascsubtag=kba-explore",
-        "price": "$20.79"
+        "price": "$25.99"
       },
       {
-        "asin": "B0F8BNZCJG",
-        "title": "Borescope Camera with Light for Kids, Ashfly STEM Science Educational Toy for 3 4 5 6 7 8 Years Old Boys & Girls, 2.4\" Screen Snake Scope Camera for Birthday Outdoor Camping Nature Exploration-Green",
-        "image": "https://m.media-amazon.com/images/I/51ap3WIY6KL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0F8BNZCJG?tag=kidsbayarea0d-20&ascsubtag=kba-explore",
-        "price": "$25.07"
+        "asin": "B0GYSQ63D7",
+        "title": "Road Trip Essentials for Kids Kit with 10+ Screen Free Activities | Roadtrip, Car Ride and Airplane Activities, Sensory Toys, Travel Games, Crafts, Fidgets, For Boys and Girls",
+        "image": "https://m.media-amazon.com/images/I/51UassmMdJL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0GYSQ63D7?tag=kidsbayarea0d-20&ascsubtag=kba-explore",
+        "price": "$24.99"
       },
       {
-        "asin": "B0DB794BKQ",
-        "title": "Mini First Aid Kit - 150 Piece Small Waterproof EVA Hard Shell Case | Compact First Aid Kit with Comprehensive Supplies for Home, Car, Travel, Camping, Truck, Hiking, Sports, Office, Outdoor(Red)",
-        "image": "https://m.media-amazon.com/images/I/411tLyA56aL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0DB794BKQ?tag=kidsbayarea0d-20&ascsubtag=kba-explore",
-        "price": "$8.49"
+        "asin": "B0GVVSJWY4",
+        "title": "EVERLIT CARE Bulk Mini First Aid Kit 10 Pack | Individual Travel Pouches with 25 Sterile Wound Care Essentials | for School, Classroom, Day-Care, Backpack, Sports, Car, Diaper Bag, Party Favors",
+        "image": "https://m.media-amazon.com/images/I/51+C78Q3EtL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0GVVSJWY4?tag=kidsbayarea0d-20&ascsubtag=kba-explore",
+        "price": "$21.95"
       },
       {
         "asin": "B0CKQTDLV8",
         "title": "IVYGREEN Small Kids Hiking Backpack for Camping or Short Trip, Green, S | Size: 15.0\" H x 9.0\" W x 5.0\" D. Made of Water-resistant Polyester Fabric",
         "image": "https://m.media-amazon.com/images/I/41q2npclyYL._SL160_.jpg",
         "url": "https://www.amazon.com/dp/B0CKQTDLV8?tag=kidsbayarea0d-20&ascsubtag=kba-explore",
-        "price": "$20.79"
+        "price": "$25.99"
       }
     ]
   },
   "play": {
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "source": "qwen",
     "queries": [
-      "kids sand bucket shovel set",
-      "toddler rash guard swimwear",
-      "kids portable water bottle",
-      "foldable beach umbrella kids"
+      "waterproof kids sunscreen spray",
+      "toddler splash pad bucket",
+      "portable kids water bottle",
+      "kids anti chafe balm"
     ],
     "items": [
       {
-        "asin": "B0GQSDDYQ7",
-        "title": "MGparty Collapsible Beach Toys Set for Kids, 3 Pack Foldable Sand Buckets with Shovels Molds Mesh Bag, Portable Travel Sandbox Toys for Toddlers Kids Age 3-10",
-        "image": "https://m.media-amazon.com/images/I/51tBe-JissL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0GQSDDYQ7?tag=kidsbayarea0d-20&ascsubtag=kba-play",
-        "price": "$14.99"
+        "asin": "B077D7L95C",
+        "title": "Banana Boat Sport Kids Sunscreen Spray SPF 50, 6 oz (2 Pack) | Water and sweat resistant sunblock, Easy spray application, UVA/UVB broad spectrum protection, Designed for children",
+        "image": "https://m.media-amazon.com/images/I/41CaQC4KP6L._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B077D7L95C?tag=kidsbayarea0d-20&ascsubtag=kba-play",
+        "price": "$13.86"
       },
       {
-        "asin": "B08GL2BJ9B",
-        "title": "Simple Joys by Carter's Baby and Toddler Boys' 2-Piece Swimsuit Trunk and Rashguard",
-        "image": "https://m.media-amazon.com/images/I/41OtSlQls0L._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B08GL2BJ9B?tag=kidsbayarea0d-20&ascsubtag=kba-play",
-        "price": "$21.00"
+        "asin": "B0C75ZS35H",
+        "title": "Backyard Waterpark with Splash Wheel, Dump Buckets for Kids Outdoor Water Play",
+        "image": "https://m.media-amazon.com/images/I/51PNH25-goL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0C75ZS35H?tag=kidsbayarea0d-20&ascsubtag=kba-play",
+        "price": "$79.99"
       },
       {
-        "asin": "B0D9LY1YW4",
-        "title": "Fijinhom 12oz Kids Water Bottle for School, Toddler Water Bottles with Straws, Insulated Water Bottles for Boys&Girls, Stainless Steel Vacuum Insulated Bottle for Kids, Leak-Proof, BPA-Free, Blue",
-        "image": "https://m.media-amazon.com/images/I/41FkX4TWTIL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0D9LY1YW4?tag=kidsbayarea0d-20&ascsubtag=kba-play",
-        "price": "$8.49"
+        "asin": "B0BVPRGQDB",
+        "title": "MILTON 4 pack 6 oz Kids Water Bottle for School Leak Free Flip Lid- Portable Small Sports Water Bottle for Adults Carry Strap Party Favors for Kids Treats Prizes Gifts Goodie Bag Stuffers Bulk Pack",
+        "image": "https://m.media-amazon.com/images/I/415GNSxIGqL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B0BVPRGQDB?tag=kidsbayarea0d-20&ascsubtag=kba-play",
+        "price": "$11.99"
       },
       {
-        "asin": "B0CDC1668X",
-        "title": "PLULON Kids Beach Chair with Umbrella Folding Lawn and Camping Chair with Summer Shade Children's Beach Chair for Pool Travel Outdoor(for 1-5 Years Old)",
-        "image": "https://m.media-amazon.com/images/I/31Px5Z+IZnL._SL160_.jpg",
-        "url": "https://www.amazon.com/dp/B0CDC1668X?tag=kidsbayarea0d-20&ascsubtag=kba-play",
-        "price": "$29.99"
+        "asin": "B07TV8V97T",
+        "title": "KT Health, Chafe Safe, Anti-Friction Balm, All-Day Friction Protection, Large, Unscented",
+        "image": "https://m.media-amazon.com/images/I/311kClxhZSL._SL160_.jpg",
+        "url": "https://www.amazon.com/dp/B07TV8V97T?tag=kidsbayarea0d-20&ascsubtag=kba-play",
+        "price": "$9.97"
       }
     ]
   }

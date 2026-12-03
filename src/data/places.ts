@@ -2118,8 +2118,8 @@ export const places: Place[] = [
     priceLevel: "$$",
     rating: 4.2,
     description: {
-      en: "Premier trampoline park featuring open jump rooms, dodgeball court, stunt bag, 28-foot rock climbing wall, aerial silks, and a designated area for kids 6 and under. Offers Rockin' Tots sessions at discounted prices.",
-      zh: "顶级蹦床公园，设有开放跳跃房间、躲避球场、特技气垫、28英尺攀岩墙、空中绸缎和6岁以下儿童专区。提供优惠价格的幼儿时段。",
+      en: "Rockin' Jump Concord is an East Bay indoor trampoline park on Challenge Dr in Concord with open jump floors, a dodgeball court, 28-foot rock climbing wall, aerial silks, stunt bag, and a dedicated area for kids 6 and under. Rockin' Tots morning sessions offer discounted entry for the youngest jumpers.",
+      zh: "Rockin' Jump Concord 是位于东湾 Concord Challenge Dr 的室内蹦床公园，设有开放跳跃区、躲避球场、28 英尺攀岩墙、空中绸缎、特技气垫，以及专为 6 岁以下孩子设计的区域。Rockin' Tots 早间场次专为小朋友提供优惠票价。",
     },
     tips: "Admission charged per person for 90 min. Rockin' Tots mornings are best for little ones. Non-participating adults free.",
     parking: "Free parking at 1631 Challenge Dr",
@@ -13640,8 +13640,8 @@ export const places: Place[] = [
     priceLevel: "free",
     rating: 4.5,
     description: {
-      en: "A family paradise with a sailboat-themed Scow Schooner Playground, pedal boat rentals on the lake, flat stroller-friendly trails connecting to the Bay Trail, and a kite-flying area. Free parking and admission with cafe on site. The 750-acre park also has a sailing lake, miles of paved bike trails, and a nature preserve.",
-      zh: "家庭乐园，拥有帆船主题的斯考帆船游乐场、湖上脚踏船租赁、连接湾区步道的平坦适合推车的步道和放风筝区。免费停车和入场，设有咖啡馆。这座750英亩的公园还有可以帆船的湖泊、数英里的铺设自行车道和自然保护区。",
+      en: "Shoreline Park in Mountain View is a free 750-acre South Bay park with the sailboat-themed Scow Schooner Playground, pedal boat rentals on Shoreline Lake, flat stroller-friendly Bay Trail connections, and a wide kite-flying meadow. A cafe sits on site, and miles of paved bike paths make it easy to explore with the whole family.",
+      zh: "Mountain View 的 Shoreline Park 是一座 750 英亩的南湾大型公园，免费入场。园内有帆船主题的 Scow Schooner Playground、Shoreline Lake 脚踏船租赁、连接湾区步道的平坦推车步道，以及宽阔的放风筝草地。园内设有咖啡馆，数英里的铺装自行车道方便全家骑行探索。",
     },
     tips: "Pedal boats seat 4 and rent by the hour. Playground is great for toddlers and elementary-age. Flat trails are perfect for learning to ride bikes.",
     parking: "Free parking at 3070 N Shoreline Blvd, Mountain View.",
@@ -14261,8 +14261,8 @@ export const places: Place[] = [
     priceLevel: "$$",
     rating: 4.7,
     description: {
-      en: "The Niles Canyon Railway Train of Lights is a family holiday train that runs through Niles Canyon between Niles in Fremont and Sunol in late November and December. The 13-mile round-trip takes a little over an hour; one departure leaves Niles at dusk and another leaves Sunol after dark.",
-      zh: "Niles Canyon Railway Train of Lights 是一列节日灯光火车，11 月下旬到 12 月在 Fremont 的 Niles 和 Sunol 之间穿越 Niles Canyon。往返 13 英里，约一个多小时；一班在黄昏从 Niles 出发，另一班天黑后从 Sunol 出发。",
+      en: "The Niles Canyon Railway Train of Lights is a sell-out family holiday train riding through Niles Canyon between Fremont and Sunol. Running late November through December, the 13-mile round-trip takes about an hour; one departure leaves from Niles in Fremont at dusk and another leaves Sunol after dark.",
+      zh: "Niles Canyon Railway Train of Lights 是一列穿越 Niles Canyon、在 Fremont 和 Sunol 之间运行的节日灯光列车，历年票务常常售罄。11 月下旬至 12 月运行，往返 13 英里约一个多小时；一班在黄昏从 Fremont 的 Niles 出发，另一班天黑后从 Sunol 出发。",
     },
     tips: "Tickets usually go on sale in October and sell out \u2014 book early. Check ncry.org for this season's dates and departures.",
     parking: "Free parking at the Sunol depot; the Niles depot is in Fremont's Niles district.",
