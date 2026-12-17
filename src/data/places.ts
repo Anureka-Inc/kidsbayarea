@@ -1502,8 +1502,8 @@ export const places: Place[] = [
     priceLevel: "free",
     rating: 4.8,
     description: {
-      en: "An award-winning inclusive playground designed for children of ALL abilities. Features a music zone, swing zone, spinning zone, and sensory wall. Every element is accessible and thoughtfully designed for kids with different needs.",
-      zh: "获奖的全包容性游乐场，为所有能力的儿童设计。有音乐区、秋千区、旋转区和感官墙。每个元素都经过精心设计，适合不同需求的孩子。",
+      en: "Magical Bridge Playground in Palo Alto is a free, award-winning inclusive playground at Mitchell Park, designed so children of all abilities — including those using wheelchairs or with sensory needs — can play side by side. Magical Bridge features a music zone, swing zone, spinning zone, and sensory wall, all fully accessible with wide pathways and surfaces built for everyone.",
+      zh: "Palo Alto Mitchell Park 的 Magical Bridge Playground 是一座免费的获奖全融合游乐场，专为各种能力的儿童设计——包括乘坐轮椅或有感觉统合需求的孩子——让所有人都能肩并肩玩耍。Magical Bridge 设有音乐区、秋千区、旋转区和感官墙，全部无障碍设计，配有宽阔通道和适合所有人的地面铺装。",
     },
     tips: "Gets very crowded on weekends. Weekday visits offer a calmer experience. Bring water bottles.",
     parking: "Free parking lot at Mitchell Park. Can fill up quickly on weekends.",
@@ -2964,8 +2964,8 @@ export const places: Place[] = [
     priceLevel: "$$",
     rating: 4.1,
     description: {
-      en: "San Francisco's ultimate indoor playground theme park at 1650 Polk St, near Russian Hill. A colorful, exciting play space with multi-level structures, slides, and climbing elements designed for younger children.",
-      zh: "位于旧金山Polk街1650号、靠近俄罗斯山的终极室内游乐主题公园。色彩缤纷的游乐空间，设有多层游乐设施、滑梯和攀爬项目，专为幼童设计。",
+      en: "WOW Kids Playground at 1650 Polk St in San Francisco is an indoor playground and play-cafe in the Russian Hill neighborhood, designed for children up to age 8. WOW Kids features multi-level play structures, slides, ball pits, and themed climbing elements in a colorful, air-conditioned space. Weekday sessions are quieter and great for stroller-pushing families.",
+      zh: "旧金山俄罗斯山区 Polk St 1650 号的 WOW Kids Playground 是一家室内游乐场兼亲子咖啡馆，专为 8 岁以下儿童设计。WOW Kids 设有多层游乐结构、滑梯、球池和主题攀爬设施，空间宽敞，配有空调。工作日场次更安静，非常适合带婴儿车的家庭。",
     },
     tips: "Good for toddlers and preschoolers. Check their Instagram for special events and themed play sessions.",
     parking: "Street parking on Polk St. Metered parking available in the neighborhood.",
@@ -10162,8 +10162,8 @@ export const places: Place[] = [
     priceLevel: "$$",
     rating: 4.6,
     description: {
-      en: "The Bay Area's official Sanrio store packed with Hello Kitty, My Melody, Kuromi, Cinnamoroll, and other beloved characters. Features plush toys, stationery, beauty products, clothing, and exclusive merchandise that kids love.",
-      zh: "湾区官方三丽鸥专卖店，满是Hello Kitty、美乐蒂、酷洛米、肉桂狗和其他人气角色的商品。有毛绒玩具、文具、美妆、服装和孩子们喜爱的独家商品。",
+      en: "Sanrio Cupertino at The Marketplace on Stevens Creek Blvd is the Bay Area's official Sanrio store, stocked with Hello Kitty, My Melody, Kuromi, and Cinnamoroll plush toys, stationery, clothing, and exclusive Bay Area merchandise loved by kids and collectors alike. Also carries beauty products and gifts from across the Sanrio universe.",
+      zh: "库比蒂诺 Stevens Creek Blvd 上 The Marketplace 里的 Sanrio Cupertino 是湾区官方三丽鸥专卖店，备有 Hello Kitty、美乐蒂、酷洛米和肉桂狗的毛绒玩具、文具、服装和湾区独家商品，深受孩子和收藏爱好者喜爱。另售美妆产品及三丽鸥旗下各角色授权周边。",
     },
     tips: "Often has exclusive Bay Area merchandise. Can get crowded on weekends.",
     parking: "Free parking at The Marketplace shopping center.",
